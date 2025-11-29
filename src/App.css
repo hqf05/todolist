@@ -1,3 +1,7 @@
+body{
+  font-family: Alexandria !important;
+}
+
 .App {
   text-align: center;
 }
@@ -36,3 +40,30 @@
     transform: rotate(360deg);
   }
 }
+.iconbutton {
+  transition: all 0.2s !important;
+}
+.iconbutton:hover{
+  background-color:#282c3432 !important;
+  box-shadow: 0px 7px 7px rgba(0, 0, 0 , 0.4);
+}
+.todocard{
+  transition: all 0.2s !important;
+}
+.todocard:hover{
+  padding-bottom: 20px;
+  padding-top: 20px;
+  box-shadow: 0 7px 7px rgba(0,0,0,0.4);
+}
+/* coustom fonts */
+@font-face {
+  font-family: Alexandria;
+  src: url("/public/fonts/Alexandria-Bold.ttf");
+  font-weight: 900;
+}
+@font-face {
+  font-family: Alexandria;
+  src: url("/public/fonts/Alexandria-Light.ttf");
+  font-weight: 100;
+}
+/* ===coustom fonts === */
